@@ -1,0 +1,3 @@
+D:/Projects/XADC_Interfacing/freeRTOS_Platform/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+D:/Projects/XADC_Interfacing/freeRTOS_Platform/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+D:/Projects/XADC_Interfacing/freeRTOS_Platform/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Aug  2 11:19:09 2025
+# Process ID         : 38568
+# Current directory  : D:/Projects/XADC_Interfacing/vivado_project/xadc_test.runs/xadc_led_block_axi_mem_intercon_imp_auto_us_2_synth_1
+# Command line       : vivado.exe -log xadc_led_block_axi_mem_intercon_imp_auto_us_2.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source xadc_led_block_axi_mem_intercon_imp_auto_us_2.tcl
+# Log file           : D:/Projects/XADC_Interfacing/vivado_project/xadc_test.runs/xadc_led_block_axi_mem_intercon_imp_auto_us_2_synth_1/xadc_led_block_axi_mem_intercon_imp_auto_us_2.vds
+# Journal file       : D:/Projects/XADC_Interfacing/vivado_project/xadc_test.runs/xadc_led_block_axi_mem_intercon_imp_auto_us_2_synth_1\vivado.jou
+# Running On         : DESKTOP-NMB39GT
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 7 2700X Eight-Core Processor         
+# CPU Frequency      : 3693 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 17098 MB
+# Swap memory        : 9126 MB
+# Total Virtual      : 26225 MB
+# Available Virtual  : 9107 MB
+#-----------------------------------------------------------
+source xadc_led_block_axi_mem_intercon_imp_auto_us_2.tcl -notrace
